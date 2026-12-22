@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Tool caches and coverage
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Mojang's data and jars: generated or downloaded locally, never committed.
+# Anchored to the repo root so the src/cobblestone/data package is still tracked.
+/data/
+*.jar
+
+# Worlds, server runtime files and logs
+/world/
+/worlds/
+/reference-server/
+/logs/
+/crash-reports/
+/server.properties
+/eula.txt
+/ops.json
+/whitelist.json
+/banned-players.json
+/banned-ips.json
+/usercache.json
+
+# Editors and OS
+*.swp
+*~
+.DS_Store
