@@ -2,7 +2,12 @@
 name: Ticket
 about: A unit of work from the plan, ready for implementation
 title: "COB-NNN: "
+labels: ["ticket"]
 ---
+
+| Priority | Size | Sprint | Checklist rows |
+| --- | --- | --- | --- |
+| P0, P1, P2 or P3 | S, M or L | Sprint N or Backlog | M1-001, … |
 
 ## Context
 
@@ -27,6 +32,9 @@ title: "COB-NNN: "
 
 - **Size:** S, M or L
 - **Depends on:**
+- **Blocks:**
+
+<!-- Also record each dependency with the issue's "Blocked by" link in the sidebar. -->
 
 ## Definition of ready
 

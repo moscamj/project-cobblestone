@@ -1,6 +1,12 @@
 ## Ticket
 
-COB-NNN
+Closes #N (COB-NNN)
+
+<!-- "Closes #N" closes the issue on merge, and the board moves its card to Done. -->
+
+## Checklist rows
+
+<!-- The checklist IDs this pull request completes, such as M1-001. -->
 
 ## What changed
 

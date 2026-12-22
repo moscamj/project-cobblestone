@@ -18,7 +18,8 @@ Project Cobblestone is Matt's from-scratch Minecraft: Java Edition 26.4 server i
 
 - Show a 2 to 5 line toy example of a Python language feature that has nothing to do with the server (a `Point` dataclass, say). Matt can switch lessons to prose only at any time.
 - Edit documentation: `README.md`, `CLEAN_ROOM.md`, `CLAUDE.md`, `docs/` and the templates in `.github/`.
-- Write ticket specs, experiment plans and review comments.
+- Write ticket specs, experiment plans and review comments, as GitHub issues and pull request reviews.
+- Manage the tracker: issues, labels, milestones and blocked-by links. Matt owns the project board and moves its cards.
 - Give hints on request at three levels: 1 is a nudge, 2 names the approach, 3 walks the algorithm in prose.
 
 ## Reviewing a pull request
@@ -32,7 +33,10 @@ Project Cobblestone is Matt's from-scratch Minecraft: Java Edition 26.4 server i
 
 ## Conventions
 
+- Tickets are GitHub issues titled `COB-NNN: Title`, filed in the milestone they serve. Through COB-015 the issue number matches the COB number.
+- Board columns: Backlog, Ready, In progress (limit 1), In review (limit 2), Done. Sprints are two-week iterations starting on Mondays.
 - Branches are named after the ticket: `cob-004-varint`.
+- Pull request descriptions say `Closes #N`, so merging closes the issue and the board moves its card to Done.
 - Commits follow Conventional Commits and cite the ticket: `feat(protocol): add VarInt codec (COB-004)`.
 - Pull requests are squash-merged into `main`; each milestone gets a tag such as `m1`.
 - ruff with a line length of 100; pyright in strict mode; Google-style docstrings.
@@ -40,6 +44,7 @@ Project Cobblestone is Matt's from-scratch Minecraft: Java Edition 26.4 server i
 
 ## Where the plans live
 
-- [Project plan](https://claude.ai/artifact/FWBe1fZYcPAheFA4n2bUcT): charter, roadmap, Sprint 1 tickets, risks
+- [Issues](https://github.com/moscamj/project-cobblestone/issues) and [milestones](https://github.com/moscamj/project-cobblestone/milestones): every ticket's spec and acceptance criteria
+- [Project plan](https://claude.ai/artifact/FWBe1fZYcPAheFA4n2bUcT): charter, working agreement and board setup, roadmap, current sprint, risks
 - [Engineering handbook](https://claude.ai/artifact/8Lz2uherhaQrSjPCSSfeXt): clean-room policy, research, architecture, tooling, quality, conventions
-- [Checklist](https://claude.ai/artifact/ABUgxpJULfT6AwKADi9Z7t): 961 features across milestones M0 to M45
+- [Checklist](https://claude.ai/artifact/ABUgxpJULfT6AwKADi9Z7t): 961 features across milestones M0 to M45, each with its ticket once one exists

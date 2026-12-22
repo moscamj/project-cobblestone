@@ -2,6 +2,7 @@
 name: Experiment
 about: A black-box test against vanilla 26.4 for behaviour the docs don't settle
 title: "EXP-NNN: "
+labels: ["experiment"]
 ---
 
 ## Question
@@ -23,4 +24,4 @@ title: "EXP-NNN: "
 
 ## Ticket
 
-COB-NNN
+#N (COB-NNN)
